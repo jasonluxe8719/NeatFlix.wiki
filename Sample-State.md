@@ -30,6 +30,7 @@ entities: {
      id: 3,
      title: "Terrace House",
      description: "Six strangers share a fabulous house in Tokyo",
+     imgUrl: "https://miro.medium.com/max/960/1*_5zBm8p-LKlteC648dVQ5Q.jpeg",
      userIds: [1, 2],
      genreId: 6,
      },
@@ -45,6 +46,7 @@ entities: {
      id: 10,
      title: "Itaewon Class",
      description: "In a colorful Seoul neighborhood, an ex-con fights to make his ambitious dreams a reality",
+     imgUrl: ""https://occ-0-1068-92.1.nflxso.net/dnm/api/v6/X194eJsgWBDE2aQbaNdmCXGUP-Y/AAAABRQyH2U1o2ZJ1BbK-b0YMEzyxK1NkTvIhSvmLJCBvpeZG7tHRXeT06hurw7lvIKpJYNMDhHsqnu61RZcRjxQQVagy1Vs-D1RhkVekWaf1DGDeOrzjv38yby2rYNvZw.jpg?r=70a,
      userIds: [2],
      genreId: 7,
     }
