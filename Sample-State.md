@@ -46,7 +46,7 @@ entities: {
      id: 10,
      title: "Itaewon Class",
      description: "In a colorful Seoul neighborhood, an ex-con fights to make his ambitious dreams a reality",
-     imgUrl: ""https://occ-0-1068-92.1.nflxso.net/dnm/api/v6/X194eJsgWBDE2aQbaNdmCXGUP-Y/AAAABRQyH2U1o2ZJ1BbK-b0YMEzyxK1NkTvIhSvmLJCBvpeZG7tHRXeT06hurw7lvIKpJYNMDhHsqnu61RZcRjxQQVagy1Vs-D1RhkVekWaf1DGDeOrzjv38yby2rYNvZw.jpg?r=70a,
+     imgUrl: ""https://occ-0-1068-92.1.nflxso.net/dnm/api/v6/X194eJsgWBDE2aQbaNdmCXGUP-Y/AAAABRQyH2U1o2ZJ1BbK-b0YMEzyxK1NkTvIhSvmLJCBvpeZG7tHRXeT06hurw7lvIKpJYNMDhHsqnu61RZcRjxQQVagy1Vs-D1RhkVekWaf1DGDeOrzjv38yby2rYNvZw.jpg?r=70a",
      userIds: [2],
      genreId: 7,
     }
@@ -56,6 +56,6 @@ ui: {
   loading: true/false
 },
 errors: {
-  login: ["Incorrect username/password combination"],
-  
+  login: ["Incorrect username/password combination"]
+}
 ```
