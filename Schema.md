@@ -22,11 +22,9 @@
 | :-------------- |:-------------:| :------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `type`          | string        | not null, indexed, unique      |
-| `video_id`      | integer       | not null, indexed, foreign key |
 |`created_at`     | datetime      | not null                       |
 |`updated_at`     | datetime      | not null                       |
 
-* `video_id` references `videos`
 * index on `type, unique: true`
 
 ## **`videos`**
