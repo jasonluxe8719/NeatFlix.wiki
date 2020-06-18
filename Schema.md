@@ -21,11 +21,11 @@
 | column name     | data type     | details                        |
 | :-------------- |:-------------:| :------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `type`          | string        | not null, indexed, unique      |
+| `name`          | string        | not null, indexed, unique      |
 |`created_at`     | datetime      | not null                       |
 |`updated_at`     | datetime      | not null                       |
 
-* index on `type, unique: true`
+* index on `name, unique: true`
 
 ## **`videos`**
 
