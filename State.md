@@ -16,12 +16,12 @@ entities: {
   genres: {
     6: {
       id: 6,
-      type: "Reality",
+      name: "Reality",
       videoIds: [3],
     },
     7: {
       id: 7,
-      type: "K-dramas",
+      name: "K-dramas",
       videoIds: [5, 10],
     }
   },
