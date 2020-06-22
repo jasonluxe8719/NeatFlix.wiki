@@ -22,3 +22,5 @@
 * `POST /api/videos/:video_id/favorites` - add a video to My List
 * `DELETE /api/videos/:video_id/favorites` - delete a video from My List
 
+### **`genres`**
+* `GET /api/genres/:id` - returns all videos for the selected genre
