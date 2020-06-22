@@ -2,12 +2,12 @@
 
 NeatFlix is a web app clone of Netflix that allows subscribed users to experience quality home television services.
 
-### **1. Hosting on Heroku (1 day)**
-
-### **2. New account creation, login, and guest/demo login (2 days)**
+### **1. New account creation, login, and guest/demo login (2 days)**
    * Users can sign up, log in, log out
    * Users can use a demo login to try the site
    * Users do not have access to any videos unless subscribed
+
+### **2. Hosting on Heroku (1 day)**
 
 ### **3. Display video index/index items (3 days)**
    * Logged-in user can see an index page of all videos available on NeatFlix
