@@ -6,10 +6,8 @@ Components are organized as follows:
   * `App`
     * `NavBar`
       * Home
-      * TV Shows
-      * Movies
       * My List
-      * Search
+      * Search (Input text)
     *  main component
     * `Footer`
 
@@ -22,8 +20,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:userId/`
-  * `ProfileComponent` (**BONUS** - if time allows)
-* `/users/:userId/my-list`
+* `/favorites`
   * `VideoIndex`
     * `VideoIndexItem`
+* `/users/:userId/`
+  * `ProfileComponent` (**BONUS** - if time allows)
