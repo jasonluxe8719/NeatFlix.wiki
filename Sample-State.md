@@ -5,12 +5,12 @@ entities: {
     1: {
       id: 1,
       email: "jasonpark@aa.io",
-      myListVideoIds: [3, 5],
+      favorites: [3, 5],
     },
     2: {
       id: 2,
       email: "fernando@torres.com",
-      myListVideoIds: [3, 10],
+      favorites: [3, 10],
     }
   },
   genres: {
@@ -31,7 +31,6 @@ entities: {
      title: "Terrace House",
      description: "Six strangers share a fabulous house in Tokyo",
      imgUrl: "https://miro.medium.com/max/960/1*_5zBm8p-LKlteC648dVQ5Q.jpeg",
-     userIds: [1, 2],
      genreId: 6,
      },
    5: {
@@ -39,7 +38,6 @@ entities: {
      title: "Kingdom",
      description: "The crown prince becomes only hope against a mysterious plague overtaking the land",
      imgUrl: "https://m.media-amazon.com/images/M/MV5BNTBlZmE4YzItNTY5Mi00NmIxLTlhZTAtOWIxNjFlNTMzNmI1XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SY1000_CR0,0,675,1000_AL_.jpg",
-     userIds: [1],
      genreId: 7,
      },
    10: {
@@ -47,7 +45,6 @@ entities: {
      title: "Itaewon Class",
      description: "In a colorful Seoul neighborhood, an ex-con fights to make his ambitious dreams a reality",
      imgUrl: "https://occ-0-1068-92.1.nflxso.net/dnm/api/v6/X194eJsgWBDE2aQbaNdmCXGUP-Y/AAAABRQyH2U1o2ZJ1BbK-b0YMEzyxK1NkTvIhSvmLJCBvpeZG7tHRXeT06hurw7lvIKpJYNMDhHsqnu61RZcRjxQQVagy1Vs-D1RhkVekWaf1DGDeOrzjv38yby2rYNvZw.jpg?r=70a",
-     userIds: [2],
      genreId: 7,
     }
   },
