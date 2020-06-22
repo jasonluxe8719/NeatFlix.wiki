@@ -1,6 +1,6 @@
 # **MVP List**
 
-NeatFlix is a web app clone of NetFlix that allows subscribed users to experience quality home television services.
+NeatFlix is a web app clone of Netflix that allows subscribed users to experience quality home television services.
 
 ### **1. Hosting on Heroku (1 day)**
 
