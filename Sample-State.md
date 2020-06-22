@@ -4,12 +4,12 @@ entities: {
   users: {
     1: {
       id: 1,
-      username: "Jason",
+      email: "jasonpark@aa.io",
       myListVideoIds: [3, 5],
     },
     2: {
       id: 2,
-      username: "Amy",
+      email: "fernando@torres.com",
       myListVideoIds: [3, 10],
     }
   },
