@@ -38,7 +38,20 @@
 |`created_at`     | datetime      | not null                       |
 |`updated_at`     | datetime      | not null                       |
 
-* `user_id` references `users`
 * `genre_id` references `genres`
-* index on `user_id`
 * index on `genre_id`
+
+## **`favorites`**
+
+| column name     | data type     | details                        |
+| :-------------- |:-------------:| :------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `video_id`      | integer       | not null, indexed, foreign key |
+|`created_at`     | datetime      | not null                       |
+|`updated_at`     | datetime      | not null                       |
+
+* `user_id` references `users`
+* `video_id` references `videos`
+* index on `user_id`
+* index on `video_id`
