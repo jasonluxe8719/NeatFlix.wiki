@@ -2,7 +2,7 @@ Welcome to the NeatFlix wiki!
 
 # NeatFlix Proposal
 
-[NeatFlix Heroku link will come here]
+[NeatFlix Heroku Link](https://neatflix.herokuapp.com/#/)
 
 * [MVP List](https://github.com/jasonluxe8719/NeatFlix/wiki/MVP-List) 
 * [Database Schema](https://github.com/jasonluxe8719/NeatFlix/wiki/Database-Schema)
